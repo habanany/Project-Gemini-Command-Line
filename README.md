@@ -1,2 +1,2 @@
 # Project-Gemini-Command-Line
-Project VS code Gemini Command Line Practice
+Project Github Gemini Command Line Practice
